@@ -1,0 +1,14 @@
+order_id,date,product,category,quantity,unit_price,total
+1,2026-12-01,Notebook,Stationery,5,60,300
+2,2026-12-01,Pen,Stationery,10,20,200
+3,2026-12-02,Headphones,Electronics,2,1500,3000
+4,2026-12-02,Mouse,Electronics,3,700,2100
+5,2026-12-03,Water Bottle,Home,4,250,1000
+6,2026-12-03,Notebook,Stationery,2,60,120
+7,2026-12-04,Keyboard,Electronics,1,1800,1800
+8,2026-12-04,Desk Lamp,Home,,450,
+9,2026-12-05,Pen,Stationery,20,20,400
+10,2026-12-05,Backpack,Home,2,900,1800
+11,2026-12-06,Headphones,Electronics,1,1500,1500
+12,2026-12-06,Notebook,Stationery,5,60,300
+1,2026-12-01,Notebook,Stationery,5,60,300

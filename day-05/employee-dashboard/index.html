@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Employee Dashboard — Day 5</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div>
+      <h1>Employee Dashboard</h1>
+      <p>Day 5 · HTML, CSS &amp; vanilla JavaScript — no libraries</p>
+    </div>
+    <button id="addEmployeeBtn" class="btn btn-primary" type="button">+ Add Employee</button>
+  </header>
+
+  <main>
+    <!-- Statistics, filled by app.js using reduce() -->
+    <section class="stats" aria-label="Statistics">
+      <article class="stat-card"><span>Total Employees</span><strong id="statTotal">–</strong></article>
+      <article class="stat-card"><span>Average Salary</span><strong id="statAverage">–</strong></article>
+      <article class="stat-card"><span>Departments</span><strong id="statDepartments">–</strong></article>
+      <article class="stat-card"><span>Total Payroll</span><strong id="statPayroll">–</strong></article>
+    </section>
+
+    <!-- Search / filter / sort controls -->
+    <section class="controls" aria-label="Search and filter">
+      <input id="searchInput" type="search" placeholder="Search by name, role or email…" />
+      <select id="departmentFilter" aria-label="Filter by department">
+        <option value="All">All Departments</option>
+      </select>
+      <select id="sortSelect" aria-label="Sort employees">
+        <option value="name-asc">Name (A–Z)</option>
+        <option value="name-desc">Name (Z–A)</option>
+        <option value="salary-desc">Salary (high → low)</option>
+        <option value="salary-asc">Salary (low → high)</option>
+        <option value="joining-asc">Joining date (oldest)</option>
+        <option value="joining-desc">Joining date (newest)</option>
+      </select>
+    </section>
+
+    <p id="resultCount" class="result-count" role="status"></p>
+    <section id="employeeGrid" class="employee-grid" aria-live="polite"></section>
+    <p id="emptyState" class="empty-state" hidden>No employees match your search.</p>
+  </main>
+
+  <!-- Details dialog -->
+  <dialog id="detailsDialog">
+    <div id="detailsContent"></div>
+    <button class="btn" type="button" data-close>Close</button>
+  </dialog>
+
+  <!-- Add / edit form dialog -->
+  <dialog id="formDialog">
+    <form id="employeeForm" novalidate>
+      <h2 id="formTitle">Add Employee</h2>
+      <input type="hidden" id="fieldId" />
+      <label>Full name *<input id="fieldName" required minlength="3" /></label>
+      <label>Email *<input id="fieldEmail" type="email" required /></label>
+      <label>Department *
+        <select id="fieldDepartment" required>
+          <option value="">Select department</option>
+          <option>Engineering</option><option>HR</option><option>Finance</option>
+          <option>Marketing</option><option>Sales</option><option>Operations</option>
+        </select>
+      </label>
+      <label>Role *<input id="fieldRole" required /></label>
+      <label>Monthly salary (₹) *<input id="fieldSalary" type="number" min="1" required /></label>
+      <label>Joining date *<input id="fieldJoiningDate" type="date" required /></label>
+      <p id="formError" class="form-error" role="alert"></p>
+      <div class="form-actions">
+        <button class="btn" type="button" data-close>Cancel</button>
+        <button class="btn btn-primary" type="submit">Save Employee</button>
+      </div>
+    </form>
+  </dialog>
+
+  <footer><p>Sample data only · Changes are kept in memory for this session</p></footer>
+  <script src="app.js"></script>
+</body>
+</html>

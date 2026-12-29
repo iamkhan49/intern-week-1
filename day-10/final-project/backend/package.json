@@ -1,0 +1,1 @@
+{"description":"Zero-dependency Node.js API for the Smart Facility Management Dashboard","engines":{"node":">=18"},"main":"server.js","name":"smart-facility-api","private":true,"scripts":{"check":"node --check server.js","start":"node server.js"},"version":"1.0.0"}

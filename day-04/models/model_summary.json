@@ -1,0 +1,80 @@
+{
+  "features": [
+    "cleanliness_score",
+    "odor_score",
+    "waste_level",
+    "complaints",
+    "footfall",
+    "hours_since_cleaning"
+  ],
+  "target": "hygiene_risk",
+  "train_rows": 180,
+  "test_rows": 60,
+  "feature_means_train": {
+    "cleanliness_score": 6.0394,
+    "odor_score": 3.9106,
+    "waste_level": 0.9389,
+    "complaints": 3.8944,
+    "footfall": 633.7667,
+    "hours_since_cleaning": 36.0267
+  },
+  "feature_stds_train": {
+    "cleanliness_score": 2.3789,
+    "odor_score": 2.5399,
+    "waste_level": 0.8244,
+    "complaints": 2.3154,
+    "footfall": 330.1053,
+    "hours_since_cleaning": 19.4426
+  },
+  "logistic_regression": {
+    "weights_standardised": {
+      "cleanliness_score": -1.738,
+      "odor_score": 1.6162,
+      "waste_level": 1.3308,
+      "complaints": 1.2793,
+      "footfall": 1.1591,
+      "hours_since_cleaning": 1.7798
+    },
+    "bias": 2.5191,
+    "final_training_loss": 0.0953
+  },
+  "decision_tree": {
+    "max_depth": 4,
+    "min_samples_split": 10
+  },
+  "test_metrics": {
+    "logistic_regression": {
+      "accuracy": 0.9333,
+      "precision": 0.9474,
+      "recall": 0.9474,
+      "f1_score": 0.9474,
+      "confusion_matrix": [
+        [
+          20,
+          2
+        ],
+        [
+          2,
+          36
+        ]
+      ]
+    },
+    "decision_tree": {
+      "accuracy": 0.8667,
+      "precision": 0.875,
+      "recall": 0.9211,
+      "f1_score": 0.8974,
+      "confusion_matrix": [
+        [
+          17,
+          5
+        ],
+        [
+          3,
+          35
+        ]
+      ]
+    }
+  },
+  "note": "scikit-learn was unavailable; both models are from-scratch NumPy implementations (see models/models.py)."
+}

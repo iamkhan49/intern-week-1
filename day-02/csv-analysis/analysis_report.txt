@@ -1,0 +1,24 @@
+CSV Analysis Report
+===================
+Total rows: 13
+Columns: order_id, date, product, category, quantity, unit_price, total
+Duplicate rows: 1
+
+Missing values per column:
+  order_id: 0
+  date: 0
+  product: 0
+  category: 0
+  quantity: 1
+  unit_price: 0
+  total: 1
+
+Numeric columns (average / minimum / maximum / total):
+  quantity: average=5.0, minimum=1.0, maximum=20.0, total=60.0 (from 12 values)
+  unit_price: average=567.69, minimum=20.0, maximum=1800.0, total=7380.0 (from 13 values)
+  total: average=1068.33, minimum=120.0, maximum=3000.0, total=12820.0 (from 12 values)
+
+Category statistics:
+  Electronics: orders=4, revenue=8400.0, average_order=2100.0
+  Home: orders=2, revenue=2800.0, average_order=1400.0
+  Stationery: orders=6, revenue=1620.0, average_order=270.0

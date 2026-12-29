@@ -1,0 +1,74 @@
+[
+    {
+        "department": "Engineering",
+        "email": "aarav.sharma@example.com",
+        "id": 1,
+        "joiningDate": "2023-04-10",
+        "name": "Aarav Sharma",
+        "role": "Software Engineer",
+        "salary": 85000
+    },
+    {
+        "department": "HR",
+        "email": "priya.nair@example.com",
+        "id": 2,
+        "joiningDate": "2022-08-01",
+        "name": "Priya Nair",
+        "role": "HR Executive",
+        "salary": 62000
+    },
+    {
+        "department": "Engineering",
+        "email": "rohan.mehta@example.com",
+        "id": 3,
+        "joiningDate": "2021-01-18",
+        "name": "Rohan Mehta",
+        "role": "Senior Engineer",
+        "salary": 115000
+    },
+    {
+        "department": "Finance",
+        "email": "sneha.patil@example.com",
+        "id": 4,
+        "joiningDate": "2023-09-04",
+        "name": "Sneha Patil",
+        "role": "Accountant",
+        "salary": 71000
+    },
+    {
+        "department": "Marketing",
+        "email": "kiran.desai@example.com",
+        "id": 5,
+        "joiningDate": "2024-02-12",
+        "name": "Kiran Desai",
+        "role": "Content Strategist",
+        "salary": 58000
+    },
+    {
+        "department": "Engineering",
+        "email": "meera.joshi@example.com",
+        "id": 6,
+        "joiningDate": "2022-11-21",
+        "name": "Meera Joshi",
+        "role": "QA Engineer",
+        "salary": 78000
+    },
+    {
+        "department": "Sales",
+        "email": "vikram.singh@example.com",
+        "id": 7,
+        "joiningDate": "2020-06-15",
+        "name": "Vikram Singh",
+        "role": "Sales Manager",
+        "salary": 96000
+    },
+    {
+        "department": "Finance",
+        "email": "anita.rao@example.com",
+        "id": 8,
+        "joiningDate": "2023-03-27",
+        "name": "Anita Rao",
+        "role": "Finance Analyst",
+        "salary": 88000
+    }
+]

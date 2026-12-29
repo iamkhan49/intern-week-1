@@ -1,0 +1,40 @@
+Facility Data Analysis Summary
+==============================
+
+Rows analysed: 60
+Locations: Bus Stand, Hospital, Market, Public Park, Railway Station, School
+Inspection period: 2026-11-01 to 2026-12-30
+
+Descriptive statistics (NumPy):
+  cleanliness_score: mean=6.36, median=6.35, std=1.65, min=3.4, max=9.7
+  odor_score: mean=3.68, median=3.55, std=1.83, min=0.0, max=7.9
+  footfall: mean=593.37, median=584.00, std=248.80, min=121.0, max=1134.0
+  complaints: mean=2.85, median=2.00, std=2.16, min=0.0, max=8.0
+
+Average cleanliness and total complaints by location:
+                 inspections  avg_cleanliness  avg_odor  avg_footfall  total_complaints
+location                                                                               
+Bus Stand                 10             4.79      4.60         727.9                47
+Market                    10             5.17      4.91         695.4                39
+Railway Station           10             5.60      4.28         961.9                42
+Public Park               10             6.90      4.12         317.9                19
+School                    10             7.80      1.99         426.3                11
+Hospital                  10             7.92      2.18         430.8                13
+
+Average cleanliness by waste level:
+waste_level
+high      4.45
+low       7.64
+medium    6.19
+
+Average cleanliness by water availability:
+water_availability
+no     7.00
+yes    6.22
+
+Correlations with complaints:
+  cleanliness_score vs complaints: -0.81
+  odor_score vs complaints: 0.60
+  footfall vs complaints: 0.50
+
+Lowest average cleanliness: Bus Stand (4.79); highest: Hospital (7.92).

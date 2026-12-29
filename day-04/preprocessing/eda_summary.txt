@@ -1,0 +1,18 @@
+Exploratory Data Analysis
+=========================
+Rows: 240
+High-risk (1): 152 (63.3%), low-risk (0): 88
+
+Feature averages by class:
+              cleanliness_score  odor_score  waste_level  complaints  footfall  hours_since_cleaning
+hygiene_risk                                                                                        
+0                          8.35        1.66         0.23        1.91    559.65                 28.09
+1                          4.73        5.30         1.31        5.05    690.80                 41.23
+
+Correlation of each feature with hygiene_risk:
+  cleanliness_score: -0.72
+  odor_score: 0.68
+  waste_level: 0.62
+  complaints: 0.66
+  footfall: 0.19
+  hours_since_cleaning: 0.31

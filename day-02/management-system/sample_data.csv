@@ -1,0 +1,7 @@
+book_id,title,author,category,price,stock,year
+1,Python Basics,Asha Rao,Programming,450,10,2022
+2,Data Science Intro,Ravi Kumar,Data Science,750,6,2023
+3,Modern History,Meena Shah,History,300,5,2020
+4,Advanced Python,Asha Rao,Programming,899,3,2024
+5,Statistics for Beginners,Kiran Patil,Data Science,550,0,2021
+6,World Geography,Meena Shah,History,350,8,2019

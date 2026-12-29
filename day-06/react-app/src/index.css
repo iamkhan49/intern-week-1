@@ -1,0 +1,47 @@
+:root {
+  --bg: #f6f7fb; --surface: #ffffff; --text: #1c2333; --muted: #667085;
+  --accent: #4f46e5; --accent-dark: #4338ca; --danger: #dc2626; --border: #e4e7f0;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--text); }
+.site-header {
+  display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap;
+  padding: 1.5rem clamp(1rem, 4vw, 3rem); background: var(--surface); border-bottom: 1px solid var(--border);
+}
+.site-header h1 { margin: 0; font-size: 1.6rem; }
+.site-header p { margin: .25rem 0 0; color: var(--muted); }
+main { max-width: 1100px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
+.stat-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.25rem; }
+.stat-card span { color: var(--muted); font-size: .85rem; }
+.stat-card strong { display: block; font-size: 1.5rem; margin-top: .25rem; }
+.controls { display: flex; gap: .75rem; flex-wrap: wrap; margin: 1.5rem 0 .5rem; }
+.controls input, .controls select, .modal input, .modal select {
+  padding: .65rem .8rem; border: 1px solid var(--border); border-radius: 8px; font: inherit; background: #fff;
+}
+.controls input { flex: 1 1 240px; }
+.result-count { color: var(--muted); }
+.employee-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; }
+.employee-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.1rem; }
+.employee-card h3 { margin: 0 0 .2rem; }
+.employee-card .role { color: var(--muted); margin: 0 0 .75rem; }
+.badge { display: inline-block; background: #eef2ff; color: var(--accent-dark); border-radius: 999px; padding: .15rem .6rem; font-size: .8rem; }
+.employee-card .salary { font-weight: 600; margin: .75rem 0; }
+.card-actions { display: flex; gap: .5rem; flex-wrap: wrap; }
+.btn { padding: .55rem .95rem; border: 1px solid var(--border); border-radius: 8px; background: #fff; cursor: pointer; font: inherit; }
+.btn:hover { border-color: var(--accent); }
+.btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+.btn-primary:hover { background: var(--accent-dark); }
+.btn-danger { color: var(--danger); }
+.empty-state { text-align: center; color: var(--muted); padding: 2rem; }
+.modal-backdrop {
+  position: fixed; inset: 0; background: rgba(15, 23, 42, .45);
+  display: grid; place-items: center; padding: 1rem; z-index: 10;
+}
+.modal { background: #fff; border-radius: 14px; padding: 1.5rem; width: min(440px, 100%); max-height: 90vh; overflow: auto; }
+.modal label { display: grid; gap: .35rem; margin-bottom: .9rem; font-size: .92rem; }
+.form-error { color: var(--danger); }
+.form-actions { display: flex; justify-content: flex-end; gap: .6rem; }
+.details-list { display: grid; grid-template-columns: auto 1fr; gap: .45rem 1rem; margin: 1rem 0; }
+.details-list dt { color: var(--muted); } .details-list dd { margin: 0; }
+footer { text-align: center; color: var(--muted); padding: 1rem; font-size: .88rem; }

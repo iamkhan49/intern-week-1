@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Facility Management Dashboard</title>
+  <meta name="description" content="Track facility cleanliness, inspections, complaints and hygiene risk.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div>
+      <h1>Smart Facility Management Dashboard</h1>
+      <p>Cleanliness, inspections, complaints and hygiene risk — in one place.</p>
+    </div>
+    <button id="reset-data" type="button" class="button secondary">Reset demo data</button>
+  </header>
+
+  <main>
+    <section aria-labelledby="metrics-heading">
+      <h2 id="metrics-heading">Overview</h2>
+      <div id="metrics" class="metrics"></div>
+    </section>
+
+    <section class="charts" aria-label="Charts">
+      <article class="card">
+        <h2>Cleanliness by facility</h2>
+        <canvas id="cleanliness-chart" width="640" height="300" role="img"
+          aria-label="Bar chart of cleanliness score for each facility"></canvas>
+      </article>
+      <article class="card">
+        <h2>Facilities by status</h2>
+        <canvas id="status-chart" width="360" height="300" role="img"
+          aria-label="Doughnut chart of facilities by status"></canvas>
+        <ul id="status-legend" class="legend"></ul>
+      </article>
+    </section>
+
+    <section aria-labelledby="facilities-heading">
+      <h2 id="facilities-heading">Facilities</h2>
+      <div class="controls">
+        <label>Search
+          <input id="search" type="search" placeholder="Name, location or type">
+        </label>
+        <label>Status
+          <select id="status-filter">
+            <option value="">All statuses</option>
+            <option value="good">Good</option>
+            <option value="needs_attention">Needs attention</option>
+            <option value="poor">Poor</option>
+          </select>
+        </label>
+        <label>Type
+          <select id="type-filter"><option value="">All types</option></select>
+        </label>
+        <label>Sort by
+          <select id="sort">
+            <option value="cleanliness">Cleanliness (worst first)</option>
+            <option value="name">Name</option>
+            <option value="complaints">Open complaints</option>
+            <option value="risk">Hygiene risk (highest first)</option>
+          </select>
+        </label>
+      </div>
+      <div id="facility-list" class="facility-grid"></div>
+      <p id="no-facilities" class="empty" hidden>No facilities match your search/filter.</p>
+      <article id="facility-details" class="card details" aria-live="polite"></article>
+    </section>
+
+    <section class="two-column">
+      <article class="card">
+        <h2>Add inspection</h2>
+        <form id="inspection-form" novalidate>
+          <label>Facility <select name="facilityId" required></select></label>
+          <label>Inspector <input name="inspector" required minlength="2" placeholder="Your name"></label>
+          <label>Cleanliness (0–10)
+            <input name="cleanliness" type="number" min="0" max="10" step="0.1" required></label>
+          <label>Odour score (0–10, higher = better)
+            <input name="odor" type="number" min="0" max="10" step="0.1" required></label>
+          <label>Waste score (0–10, higher = better)
+            <input name="waste" type="number" min="0" max="10" step="0.1" required></label>
+          <label>Notes <textarea name="notes" rows="2" maxlength="300"></textarea></label>
+          <p class="form-error" role="alert"></p>
+          <button class="button" type="submit">Save inspection</button>
+        </form>
+      </article>
+
+      <article class="card">
+        <h2>Report a complaint</h2>
+        <form id="complaint-form" novalidate>
+          <label>Facility <select name="facilityId" required></select></label>
+          <label>Your name <input name="reporter" required minlength="2" placeholder="Your name"></label>
+          <label>Category
+            <select name="category" required>
+              <option value="">Choose…</option>
+              <option>cleanliness</option><option>odour</option><option>waste</option>
+              <option>plumbing</option><option>supplies</option><option>safety</option>
+            </select></label>
+          <label>Priority
+            <select name="priority" required>
+              <option value="low">Low</option>
+              <option value="medium" selected>Medium</option>
+              <option value="high">High</option>
+            </select></label>
+          <label>Description
+            <textarea name="description" rows="3" required minlength="5" maxlength="300"
+              placeholder="What is the problem?"></textarea></label>
+          <p class="form-error" role="alert"></p>
+          <button class="button" type="submit">Submit complaint</button>
+        </form>
+      </article>
+    </section>
+
+    <section class="two-column">
+      <article class="card">
+        <h2>Recent inspections</h2>
+        <ul id="inspection-list" class="record-list"></ul>
+      </article>
+      <article class="card">
+        <h2>Complaints</h2>
+        <ul id="complaint-list" class="record-list"></ul>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>Final project demo. Data is stored in your browser (localStorage);
+       the matching Node API and SQL schema are in the project repository.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
